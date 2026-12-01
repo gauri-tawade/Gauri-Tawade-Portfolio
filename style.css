@@ -842,3 +842,25 @@ ul {
     transform: translateY(0);
 }
 
+
+/* Active Navigation */
+
+.nav-links a.active-link {
+    color: #c084fc;
+    font-weight: 700;
+}
+
+/* Typing cursor */
+
+#typing-text::after {
+    content: "|";
+    color: #c084fc;
+    animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0;
+    }
+}
+
